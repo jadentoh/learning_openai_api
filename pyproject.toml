@@ -1,0 +1,11 @@
+[project]
+name = "ai-test"
+version = "0.1.0"
+description = "testing AI capabilities"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "google-genai>=1.31.0",
+    "openai>=1.100.2",
+    "python-dotenv>=1.1.1",
+]
